@@ -1,0 +1,11 @@
+model=timesfm signal=price_impact symbol=TEAM horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.33      0.18      0.23       728
+  stationary       0.35      0.66      0.46       806
+          up       0.34      0.18      0.24       765
+
+    accuracy                           0.35      2299
+   macro avg       0.34      0.34      0.31      2299
+weighted avg       0.34      0.35      0.31      2299

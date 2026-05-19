@@ -1,0 +1,11 @@
+model=flowstate signal=mid_z symbol=ARM horizon=1000
+
+              precision    recall  f1-score   support
+
+        down       0.36      0.10      0.15      1386
+  stationary       0.37      0.74      0.50      1421
+          up       0.39      0.28      0.32      1353
+
+    accuracy                           0.38      4160
+   macro avg       0.37      0.37      0.32      4160
+weighted avg       0.37      0.38      0.33      4160

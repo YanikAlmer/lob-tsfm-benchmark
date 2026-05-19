@@ -1,0 +1,41 @@
+# Moirai-2 LoRA fine-tuning — config for mid_z signal, per-symbol run.
+# Loaded by experiments.moirai2_finetuning.train.
+
+model_id: Salesforce/moirai-2.0-R-small
+
+# Data / windowing
+signal: mid_z
+context_len: 512        # locked across all main-thesis TSFM runs
+patch_size: 16          # Moirai-2 small pretrained patch size
+num_predict_token: 4    # K — pinned, baked into pretrained out_proj
+num_train_samples: 5000
+num_val_samples: 500
+seed: 42
+
+# Optimization
+num_steps: 1000
+batch_size: 16
+lr: 1.0e-4
+weight_decay: 0.0
+warmup_steps: 50
+
+# LoRA
+lora_r: 8
+lora_alpha: 16
+lora_dropout: 0.05
+lora_target_modules:
+  # NOTE: out_proj is intentionally excluded — PEFT would match it against
+  # Moirai2Module.out_proj (a ResidualBlock, not a Linear) and crash. See
+  # lora_utils.py for the rationale. q/k/v + FFN is the canonical LoRA set.
+  - q_proj
+  - k_proj
+  - v_proj
+  - fc1
+  - fc2
+  - fc_gate
+
+# Logging / checkpointing
+log_every_n_steps: 10
+val_check_interval: 100   # in steps
+save_top_k: 1
+monitor: val_loss

@@ -1,0 +1,11 @@
+model=chronos2_full_ft_finetuned signal=mid symbol=SNPS horizon=10
+
+              precision    recall  f1-score   support
+
+        down       0.36      0.60      0.45       786
+  stationary       0.40      0.12      0.18       882
+          up       0.40      0.44      0.42       873
+
+    accuracy                           0.38      2541
+   macro avg       0.39      0.39      0.35      2541
+weighted avg       0.39      0.38      0.35      2541

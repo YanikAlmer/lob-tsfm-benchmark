@@ -1,0 +1,11 @@
+model=toto signal=ofi_0 symbol=AMZN horizon=100
+
+              precision    recall  f1-score   support
+
+        down       0.31      0.16      0.21     18163
+  stationary       0.29      0.64      0.40     14971
+          up       0.31      0.15      0.20     18362
+
+    accuracy                           0.30     51496
+   macro avg       0.30      0.32      0.27     51496
+weighted avg       0.30      0.30      0.26     51496

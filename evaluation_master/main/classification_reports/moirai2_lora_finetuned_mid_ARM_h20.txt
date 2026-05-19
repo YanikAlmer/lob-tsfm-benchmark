@@ -1,0 +1,11 @@
+model=moirai2_lora_finetuned signal=mid symbol=ARM horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.34      0.34      0.34      1314
+  stationary       0.43      0.45      0.44      1574
+          up       0.33      0.32      0.33      1272
+
+    accuracy                           0.37      4160
+   macro avg       0.37      0.37      0.37      4160
+weighted avg       0.37      0.37      0.37      4160

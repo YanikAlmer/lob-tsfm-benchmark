@@ -1,0 +1,11 @@
+model=chronos2_ft_finetuned signal=mid symbol=TEAM horizon=10
+
+              precision    recall  f1-score   support
+
+        down       0.36      0.44      0.39       725
+  stationary       0.40      0.22      0.28       810
+          up       0.39      0.50      0.44       764
+
+    accuracy                           0.38      2299
+   macro avg       0.38      0.38      0.37      2299
+weighted avg       0.38      0.38      0.37      2299

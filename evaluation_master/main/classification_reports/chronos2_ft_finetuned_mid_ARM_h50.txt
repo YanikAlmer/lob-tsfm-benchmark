@@ -1,0 +1,11 @@
+model=chronos2_ft_finetuned signal=mid symbol=ARM horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.42      0.21      0.28      1354
+  stationary       0.39      0.71      0.50      1507
+          up       0.42      0.24      0.30      1299
+
+    accuracy                           0.40      4160
+   macro avg       0.41      0.39      0.36      4160
+weighted avg       0.41      0.40      0.37      4160

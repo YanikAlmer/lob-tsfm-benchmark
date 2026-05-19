@@ -1,0 +1,11 @@
+model=timesfm_full_ft_finetuned signal=spread symbol=AMZN horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.37      0.39      0.38     18647
+  stationary       0.33      0.23      0.27     14044
+          up       0.37      0.43      0.40     18805
+
+    accuracy                           0.36     51496
+   macro avg       0.35      0.35      0.35     51496
+weighted avg       0.36      0.36      0.35     51496

@@ -1,0 +1,11 @@
+model=chronos2_stride_100 signal=mid_z symbol=AMZN horizon=10
+
+              precision    recall  f1-score   support
+
+        down       0.39      0.40      0.40     94580
+  stationary       0.29      0.23      0.26     66424
+          up       0.39      0.44      0.41     96424
+
+    accuracy                           0.37    257428
+   macro avg       0.36      0.36      0.35    257428
+weighted avg       0.36      0.37      0.37    257428

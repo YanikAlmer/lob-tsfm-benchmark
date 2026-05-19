@@ -1,0 +1,11 @@
+model=logreg signal=lob symbol=DDOG horizon=1000
+
+              precision    recall  f1-score   support
+
+        down       0.44      0.09      0.15    921005
+  stationary       0.23      0.72      0.35    487460
+          up       0.40      0.28      0.33    960582
+
+    accuracy                           0.30   2369047
+   macro avg       0.36      0.37      0.28   2369047
+weighted avg       0.38      0.30      0.27   2369047

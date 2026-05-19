@@ -1,0 +1,11 @@
+model=deeplob signal=lob symbol=ARM horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.34      0.10      0.16    668293
+  stationary       0.37      0.75      0.50    778436
+          up       0.32      0.17      0.22    664612
+
+    accuracy                           0.36   2111341
+   macro avg       0.34      0.34      0.29   2111341
+weighted avg       0.35      0.36      0.30   2111341

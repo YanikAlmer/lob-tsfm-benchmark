@@ -1,0 +1,11 @@
+model=deepvol signal=lob symbol=SNPS horizon=100
+
+              precision    recall  f1-score   support
+
+        down       0.42      0.56      0.48    437248
+  stationary       0.42      0.29      0.34    421879
+          up       0.42      0.41      0.41    438819
+
+    accuracy                           0.42   1297946
+   macro avg       0.42      0.42      0.41   1297946
+weighted avg       0.42      0.42      0.41   1297946

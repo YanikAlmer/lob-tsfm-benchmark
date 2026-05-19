@@ -1,0 +1,11 @@
+model=moirai2_stride_1 signal=spread symbol=SNPS horizon=10
+
+              precision    recall  f1-score   support
+
+        down       0.31      0.42      0.36    408651
+  stationary       0.54      0.12      0.20    449986
+          up       0.34      0.52      0.41    405197
+
+    accuracy                           0.34   1263834
+   macro avg       0.40      0.35      0.32   1263834
+weighted avg       0.40      0.34      0.32   1263834

@@ -1,0 +1,11 @@
+model=chronos2_stride_1 signal=mid_z symbol=SNPS horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.43      0.25      0.31    417444
+  stationary       0.40      0.70      0.51    425667
+          up       0.43      0.30      0.35    420723
+
+    accuracy                           0.41   1263834
+   macro avg       0.42      0.41      0.39   1263834
+weighted avg       0.42      0.41      0.39   1263834

@@ -1,0 +1,11 @@
+model=chronos2_stride_1 signal=mid_z symbol=DDOG horizon=100
+
+              precision    recall  f1-score   support
+
+        down       0.46      0.22      0.30    964879
+  stationary       0.21      0.68      0.32    424293
+          up       0.46      0.24      0.32    966563
+
+    accuracy                           0.31   2355735
+   macro avg       0.38      0.38      0.31   2355735
+weighted avg       0.42      0.31      0.31   2355735

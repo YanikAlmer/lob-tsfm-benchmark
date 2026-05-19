@@ -1,0 +1,14 @@
+# Local dev
+.venv*/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# Local data + outputs (not redistributed)
+data/
+results/
+processed/
+
+# Local env / secrets
+.env

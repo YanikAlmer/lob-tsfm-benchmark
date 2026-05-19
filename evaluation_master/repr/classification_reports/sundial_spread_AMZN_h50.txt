@@ -1,0 +1,11 @@
+model=sundial signal=spread symbol=AMZN horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.34      0.29      0.31     17679
+  stationary       0.33      0.43      0.37     15923
+          up       0.36      0.31      0.33     17894
+
+    accuracy                           0.34     51496
+   macro avg       0.34      0.34      0.34     51496
+weighted avg       0.34      0.34      0.34     51496

@@ -1,0 +1,11 @@
+model=sundial signal=imb symbol=TEAM horizon=10
+
+              precision    recall  f1-score   support
+
+        down       0.30      0.28      0.29       725
+  stationary       0.38      0.49      0.43       810
+          up       0.28      0.22      0.24       764
+
+    accuracy                           0.33      2299
+   macro avg       0.32      0.33      0.32      2299
+weighted avg       0.32      0.33      0.32      2299

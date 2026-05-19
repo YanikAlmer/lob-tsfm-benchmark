@@ -1,0 +1,11 @@
+model=sundial signal=mid symbol=ARM horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.36      0.30      0.33      1314
+  stationary       0.46      0.64      0.53      1574
+          up       0.36      0.25      0.30      1272
+
+    accuracy                           0.41      4160
+   macro avg       0.40      0.40      0.39      4160
+weighted avg       0.40      0.41      0.40      4160

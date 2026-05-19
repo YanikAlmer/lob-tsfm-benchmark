@@ -1,0 +1,11 @@
+model=deeplob signal=lob symbol=SNPS horizon=10
+
+              precision    recall  f1-score   support
+
+        down       0.45      0.47      0.46    421880
+  stationary       0.51      0.61      0.55    461156
+          up       0.48      0.35      0.41    417250
+
+    accuracy                           0.48   1300286
+   macro avg       0.48      0.48      0.47   1300286
+weighted avg       0.48      0.48      0.48   1300286

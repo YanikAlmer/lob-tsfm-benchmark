@@ -1,0 +1,11 @@
+model=ar10 signal=mid symbol=ARM horizon=1000
+
+              precision    recall  f1-score   support
+
+        down       0.57      0.00      0.00    685618
+  stationary       0.34      1.00      0.51    718374
+          up       0.56      0.00      0.00    684209
+
+    accuracy                           0.34   2088201
+   macro avg       0.49      0.33      0.17   2088201
+weighted avg       0.49      0.34      0.18   2088201

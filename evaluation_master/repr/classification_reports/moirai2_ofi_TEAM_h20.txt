@@ -1,0 +1,11 @@
+model=moirai2 signal=ofi symbol=TEAM horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.33      0.24      0.28       731
+  stationary       0.35      0.44      0.39       793
+          up       0.31      0.30      0.31       775
+
+    accuracy                           0.33      2299
+   macro avg       0.33      0.33      0.32      2299
+weighted avg       0.33      0.33      0.32      2299

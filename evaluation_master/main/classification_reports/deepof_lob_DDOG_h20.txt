@@ -1,0 +1,11 @@
+model=deepof signal=lob symbol=DDOG horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.45      0.61      0.52    909262
+  stationary       0.36      0.21      0.26    556571
+          up       0.50      0.45      0.48    926094
+
+    accuracy                           0.46   2391927
+   macro avg       0.44      0.42      0.42   2391927
+weighted avg       0.45      0.46      0.44   2391927

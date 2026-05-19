@@ -1,0 +1,11 @@
+model=flowstate signal=mid_z symbol=DDOG horizon=100
+
+              precision    recall  f1-score   support
+
+        down       0.40      0.10      0.16      1953
+  stationary       0.21      0.75      0.32       873
+          up       0.40      0.22      0.29      1897
+
+    accuracy                           0.27      4723
+   macro avg       0.34      0.36      0.26      4723
+weighted avg       0.37      0.27      0.24      4723

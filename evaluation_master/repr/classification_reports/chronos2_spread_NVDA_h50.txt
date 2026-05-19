@@ -1,0 +1,11 @@
+model=chronos2 signal=spread symbol=NVDA horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.27      0.29      0.28     40824
+  stationary       0.45      0.48      0.47     63920
+          up       0.30      0.26      0.28     40358
+
+    accuracy                           0.36    145102
+   macro avg       0.34      0.34      0.34    145102
+weighted avg       0.36      0.36      0.36    145102

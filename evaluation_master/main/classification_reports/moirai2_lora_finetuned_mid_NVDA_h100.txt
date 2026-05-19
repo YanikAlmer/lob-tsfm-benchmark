@@ -1,0 +1,11 @@
+model=moirai2_lora_finetuned signal=mid symbol=NVDA horizon=100
+
+              precision    recall  f1-score   support
+
+        down       0.32      0.28      0.30     46721
+  stationary       0.40      0.47      0.43     52381
+          up       0.31      0.29      0.30     46000
+
+    accuracy                           0.35    145102
+   macro avg       0.34      0.35      0.34    145102
+weighted avg       0.35      0.35      0.35    145102

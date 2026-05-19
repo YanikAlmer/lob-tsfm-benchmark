@@ -1,0 +1,11 @@
+model=timesfm signal=imb symbol=NVDA horizon=1000
+
+              precision    recall  f1-score   support
+
+        down       0.33      0.20      0.24     45936
+  stationary       0.39      0.65      0.48     53744
+          up       0.32      0.19      0.24     45422
+
+    accuracy                           0.36    145102
+   macro avg       0.35      0.35      0.32    145102
+weighted avg       0.35      0.36      0.33    145102

@@ -1,0 +1,11 @@
+model=toto_full_ft_finetuned signal=mid symbol=DDOG horizon=100
+
+              precision    recall  f1-score   support
+
+        down       0.50      0.18      0.27      1953
+  stationary       0.20      0.83      0.32       873
+          up       0.45      0.09      0.15      1897
+
+    accuracy                           0.26      4723
+   macro avg       0.38      0.37      0.24      4723
+weighted avg       0.43      0.26      0.23      4723

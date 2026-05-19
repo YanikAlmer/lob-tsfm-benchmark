@@ -1,0 +1,11 @@
+model=timesfm signal=imb_0 symbol=TEAM horizon=10
+
+              precision    recall  f1-score   support
+
+        down       0.28      0.22      0.25       725
+  stationary       0.43      0.61      0.50       810
+          up       0.28      0.21      0.24       764
+
+    accuracy                           0.36      2299
+   macro avg       0.33      0.35      0.33      2299
+weighted avg       0.33      0.36      0.34      2299

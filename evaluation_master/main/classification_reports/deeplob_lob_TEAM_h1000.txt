@@ -1,0 +1,11 @@
+model=deeplob signal=lob symbol=TEAM horizon=1000
+
+              precision    recall  f1-score   support
+
+        down       0.33      0.75      0.46    386960
+  stationary       0.29      0.15      0.20    373782
+          up       0.35      0.08      0.13    393045
+
+    accuracy                           0.33   1153787
+   macro avg       0.32      0.33      0.26   1153787
+weighted avg       0.33      0.33      0.26   1153787

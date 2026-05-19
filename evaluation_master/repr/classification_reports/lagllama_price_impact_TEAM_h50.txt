@@ -1,0 +1,11 @@
+model=lagllama signal=price_impact symbol=TEAM horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.36      0.19      0.25       368
+  stationary       0.35      0.69      0.47       398
+          up       0.37      0.18      0.24       391
+
+    accuracy                           0.36      1157
+   macro avg       0.36      0.35      0.32      1157
+weighted avg       0.36      0.36      0.32      1157

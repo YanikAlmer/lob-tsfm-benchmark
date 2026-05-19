@@ -1,0 +1,11 @@
+model=deepvol signal=lob symbol=AMZN horizon=100
+
+              precision    recall  f1-score   support
+
+        down       0.41      0.26      0.31   9071775
+  stationary       0.30      0.65      0.41   7560942
+          up       0.42      0.18      0.25   9142213
+
+    accuracy                           0.34  25774930
+   macro avg       0.38      0.36      0.33  25774930
+weighted avg       0.38      0.34      0.32  25774930

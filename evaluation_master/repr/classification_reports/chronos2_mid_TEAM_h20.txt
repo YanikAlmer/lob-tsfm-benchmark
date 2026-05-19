@@ -1,0 +1,11 @@
+model=chronos2 signal=mid symbol=TEAM horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.34      0.46      0.39       731
+  stationary       0.34      0.13      0.19       793
+          up       0.37      0.48      0.41       775
+
+    accuracy                           0.35      2299
+   macro avg       0.35      0.36      0.33      2299
+weighted avg       0.35      0.35      0.33      2299

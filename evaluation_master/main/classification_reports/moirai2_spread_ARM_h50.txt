@@ -1,0 +1,11 @@
+model=moirai2 signal=spread symbol=ARM horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.33      0.28      0.30      1354
+  stationary       0.40      0.45      0.42      1507
+          up       0.33      0.34      0.33      1299
+
+    accuracy                           0.36      4160
+   macro avg       0.35      0.35      0.35      4160
+weighted avg       0.35      0.36      0.35      4160

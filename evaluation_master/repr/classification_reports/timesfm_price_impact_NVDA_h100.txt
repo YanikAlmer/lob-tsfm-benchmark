@@ -1,0 +1,11 @@
+model=timesfm signal=price_impact symbol=NVDA horizon=100
+
+              precision    recall  f1-score   support
+
+        down       0.32      0.23      0.27     46721
+  stationary       0.36      0.53      0.43     52381
+          up       0.32      0.23      0.27     46000
+
+    accuracy                           0.34    145102
+   macro avg       0.33      0.33      0.32    145102
+weighted avg       0.33      0.34      0.33    145102

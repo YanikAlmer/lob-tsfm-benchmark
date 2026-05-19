@@ -1,0 +1,11 @@
+model=timesfm signal=spread symbol=ARM horizon=10
+
+              precision    recall  f1-score   support
+
+        down       0.32      0.22      0.26      1289
+  stationary       0.44      0.71      0.54      1579
+          up       0.35      0.21      0.26      1292
+
+    accuracy                           0.40      4160
+   macro avg       0.37      0.38      0.36      4160
+weighted avg       0.38      0.40      0.37      4160

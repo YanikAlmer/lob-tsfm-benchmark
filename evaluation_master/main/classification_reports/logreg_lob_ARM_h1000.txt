@@ -1,0 +1,11 @@
+model=logreg signal=lob symbol=ARM horizon=1000
+
+              precision    recall  f1-score   support
+
+        down       0.42      0.13      0.19    685766
+  stationary       0.38      0.89      0.53    718394
+          up       0.44      0.12      0.19    684301
+
+    accuracy                           0.39   2088461
+   macro avg       0.41      0.38      0.30   2088461
+weighted avg       0.41      0.39      0.31   2088461

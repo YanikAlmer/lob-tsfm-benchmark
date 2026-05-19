@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the thesis below."
+type: thesis
+title: "Can Time Series Foundation Models Predict Limit Order Book Mid-Price Movements? A Comparative Study Against Deep Learning Baselines"
+authors:
+  - family-names: Almer
+    given-names: Yanik
+    email: yanikalmer@icloud.com
+    affiliation: "University of St. Gallen (HSG)"
+date-released: "2026-05-01"
+repository-code: "https://github.com/YanikAlmer/lob-tsfm-benchmark"
+url: "https://github.com/YanikAlmer/lob-tsfm-benchmark"
+keywords:
+  - "limit order book"
+  - "time series foundation models"
+  - "financial forecasting"
+  - "market microstructure"
+  - "LoRA fine-tuning"
+  - "Moirai-2"
+  - "benchmark"

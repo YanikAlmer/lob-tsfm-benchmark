@@ -1,0 +1,11 @@
+model=fincast signal=mid_z symbol=AMZN horizon=1000
+
+              precision    recall  f1-score   support
+
+        down       0.37      0.05      0.09     17970
+  stationary       0.29      0.95      0.45     14867
+          up       0.37      0.01      0.02     18659
+
+    accuracy                           0.30     51496
+   macro avg       0.34      0.34      0.18     51496
+weighted avg       0.35      0.30      0.17     51496

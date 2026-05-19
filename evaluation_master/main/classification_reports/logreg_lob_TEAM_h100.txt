@@ -1,0 +1,11 @@
+model=logreg signal=lob symbol=TEAM horizon=100
+
+              precision    recall  f1-score   support
+
+        down       0.31      0.53      0.39    383059
+  stationary       0.32      0.20      0.25    402564
+          up       0.34      0.23      0.28    388179
+
+    accuracy                           0.32   1173802
+   macro avg       0.32      0.32      0.30   1173802
+weighted avg       0.32      0.32      0.30   1173802

@@ -1,0 +1,11 @@
+model=moirai2_stride_100 signal=spread symbol=NVDA horizon=100
+
+              precision    recall  f1-score   support
+
+        down       0.32      0.36      0.34    233506
+  stationary       0.33      0.05      0.09    262570
+          up       0.32      0.57      0.41    229383
+
+    accuracy                           0.32    725459
+   macro avg       0.32      0.33      0.28    725459
+weighted avg       0.32      0.32      0.27    725459

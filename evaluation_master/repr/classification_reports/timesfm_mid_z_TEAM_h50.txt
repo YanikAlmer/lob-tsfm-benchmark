@@ -1,0 +1,11 @@
+model=timesfm signal=mid_z symbol=TEAM horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.38      0.16      0.23       728
+  stationary       0.38      0.80      0.52       806
+          up       0.45      0.17      0.25       765
+
+    accuracy                           0.39      2299
+   macro avg       0.40      0.38      0.33      2299
+weighted avg       0.40      0.39      0.34      2299

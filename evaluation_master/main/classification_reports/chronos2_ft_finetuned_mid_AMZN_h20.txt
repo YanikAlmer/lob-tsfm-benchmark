@@ -1,0 +1,11 @@
+model=chronos2_ft_finetuned signal=mid symbol=AMZN horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.42      0.20      0.27     18647
+  stationary       0.29      0.73      0.41     14044
+          up       0.40      0.15      0.21     18805
+
+    accuracy                           0.33     51496
+   macro avg       0.37      0.36      0.30     51496
+weighted avg       0.38      0.33      0.29     51496

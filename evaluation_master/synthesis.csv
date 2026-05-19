@@ -1,0 +1,18 @@
+section,metric,model,value
+main,best bAcc — zero-shot,toto,0.3956
+main,best bAcc — lora,chronos2_ft_finetuned,0.3698
+main,best bAcc — full-ft,toto_full_ft_finetuned,0.3791
+main,best bAcc — deep,deepof,0.4114
+main,predictability_rate @ α=0.05,(IID benchmark rejection rate),0.967
+main,predictability_rate @ α=0.01,(IID benchmark rejection rate),0.9
+stride,best bAcc — chronos2,stride=1,0.3973
+stride,best bAcc — moirai2,stride=1,0.3556
+ctx,best bAcc — chronos2,ctx=1024,0.383
+ctx,best bAcc — moirai2,ctx=128,0.3527
+ctx,best bAcc — timesfm,ctx=512,0.3728
+repr,best signal — chronos2,mid_z,0.3711
+repr,best signal — lagllama,spread,0.3686
+repr,best signal — moirai2,spread,0.3517
+repr,best signal — sundial,ret,0.3666
+repr,best signal — timesfm,mid_z,0.3752
+repr,best signal — toto,mid,0.3822

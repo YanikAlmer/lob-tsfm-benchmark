@@ -1,0 +1,11 @@
+model=flowstate signal=mid_z symbol=TEAM horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.38      0.14      0.21       728
+  stationary       0.39      0.72      0.51       806
+          up       0.39      0.27      0.32       765
+
+    accuracy                           0.39      2299
+   macro avg       0.39      0.38      0.35      2299
+weighted avg       0.39      0.39      0.35      2299

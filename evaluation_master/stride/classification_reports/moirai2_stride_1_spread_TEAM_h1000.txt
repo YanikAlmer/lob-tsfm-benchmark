@@ -1,0 +1,11 @@
+model=moirai2_stride_1 signal=spread symbol=TEAM horizon=1000
+
+              precision    recall  f1-score   support
+
+        down       0.36      0.10      0.16    383264
+  stationary       0.34      0.82      0.48    372916
+          up       0.37      0.15      0.21    386895
+
+    accuracy                           0.35   1143075
+   macro avg       0.36      0.35      0.28   1143075
+weighted avg       0.36      0.35      0.28   1143075

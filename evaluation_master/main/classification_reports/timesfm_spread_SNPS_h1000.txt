@@ -1,0 +1,11 @@
+model=timesfm signal=spread symbol=SNPS horizon=1000
+
+              precision    recall  f1-score   support
+
+        down       0.43      0.14      0.21       884
+  stationary       0.32      0.79      0.46       766
+          up       0.39      0.15      0.22       891
+
+    accuracy                           0.34      2541
+   macro avg       0.38      0.36      0.29      2541
+weighted avg       0.38      0.34      0.29      2541

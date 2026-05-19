@@ -1,0 +1,11 @@
+model=fincast signal=mid_z symbol=DDOG horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.41      0.19      0.26      1921
+  stationary       0.21      0.77      0.33       876
+          up       0.42      0.14      0.21      1926
+
+    accuracy                           0.28      4723
+   macro avg       0.35      0.37      0.27      4723
+weighted avg       0.38      0.28      0.26      4723

@@ -1,0 +1,11 @@
+model=toto_full_ft_finetuned signal=mid symbol=ARM horizon=100
+
+              precision    recall  f1-score   support
+
+        down       0.43      0.26      0.32      1362
+  stationary       0.40      0.79      0.53      1499
+          up       0.46      0.13      0.20      1299
+
+    accuracy                           0.41      4160
+   macro avg       0.43      0.39      0.35      4160
+weighted avg       0.43      0.41      0.36      4160

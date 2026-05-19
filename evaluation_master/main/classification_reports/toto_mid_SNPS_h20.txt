@@ -1,0 +1,11 @@
+model=toto signal=mid symbol=SNPS horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.42      0.56      0.48       788
+  stationary       0.62      0.41      0.50       871
+          up       0.48      0.50      0.49       882
+
+    accuracy                           0.49      2541
+   macro avg       0.51      0.49      0.49      2541
+weighted avg       0.51      0.49      0.49      2541

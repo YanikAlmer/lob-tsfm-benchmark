@@ -1,0 +1,11 @@
+model=timesfm signal=spread symbol=NVDA horizon=1000
+
+              precision    recall  f1-score   support
+
+        down       0.34      0.38      0.36     45936
+  stationary       0.42      0.51      0.46     53744
+          up       0.34      0.21      0.26     45422
+
+    accuracy                           0.38    145102
+   macro avg       0.37      0.37      0.36    145102
+weighted avg       0.37      0.38      0.37    145102

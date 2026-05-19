@@ -1,0 +1,11 @@
+model=fincast signal=mid_z symbol=SNPS horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.35      0.35      0.35       788
+  stationary       0.43      0.58      0.49       871
+          up       0.40      0.27      0.33       882
+
+    accuracy                           0.40      2541
+   macro avg       0.40      0.40      0.39      2541
+weighted avg       0.40      0.40      0.39      2541

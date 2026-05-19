@@ -1,0 +1,11 @@
+model=flowstate signal=mid_z symbol=NVDA horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.31      0.12      0.17     40824
+  stationary       0.46      0.73      0.56     63920
+          up       0.30      0.20      0.24     40358
+
+    accuracy                           0.41    145102
+   macro avg       0.35      0.35      0.32    145102
+weighted avg       0.37      0.41      0.36    145102

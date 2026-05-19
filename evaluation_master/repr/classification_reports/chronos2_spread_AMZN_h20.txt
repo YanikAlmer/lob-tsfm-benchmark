@@ -1,0 +1,11 @@
+model=chronos2 signal=spread symbol=AMZN horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.38      0.32      0.35     18647
+  stationary       0.33      0.46      0.38     14044
+          up       0.38      0.33      0.35     18805
+
+    accuracy                           0.36     51496
+   macro avg       0.36      0.37      0.36     51496
+weighted avg       0.37      0.36      0.36     51496

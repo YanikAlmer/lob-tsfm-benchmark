@@ -1,0 +1,29 @@
+# TSFM requirements — install into .venv311 (Python 3.11) separately from requirements.txt
+# TimesFM and uni2ts (Moirai-2) require Python < 3.12.
+#
+# Install:
+#   /opt/homebrew/bin/python3.11 -m venv .venv311
+#   .venv311/bin/pip install -r requirements_tsfm.txt
+
+# Core numeric stack (keep these pinned to avoid conflicts)
+numpy>=1.24,<2.0
+pandas>=2.0
+pyarrow>=14.0
+
+# HuggingFace model hub + safetensors (for Moirai weight loading)
+huggingface_hub>=0.20
+safetensors>=0.4
+
+# Amazon Chronos-2
+chronos-forecasting>=1.4
+
+# Google TimesFM 2.5 (PyTorch backend)
+timesfm[torch]>=2.0
+
+# Salesforce Moirai-2
+uni2ts>=0.2
+gluonts>=0.16
+einops>=0.7
+
+# PyTorch (CPU build — replace with CUDA variant if using GPU)
+torch>=2.0

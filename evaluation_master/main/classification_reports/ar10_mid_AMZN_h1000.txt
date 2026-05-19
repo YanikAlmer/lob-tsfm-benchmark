@@ -1,0 +1,11 @@
+model=ar10 signal=mid symbol=AMZN horizon=1000
+
+              precision    recall  f1-score   support
+
+        down       0.52      0.00      0.00   8995594
+  stationary       0.29      1.00      0.45   7457743
+          up       0.28      0.00      0.00   9301343
+
+    accuracy                           0.29  25754680
+   macro avg       0.36      0.33      0.15  25754680
+weighted avg       0.37      0.29      0.13  25754680

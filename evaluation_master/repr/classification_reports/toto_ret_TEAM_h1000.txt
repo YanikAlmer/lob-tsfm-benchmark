@@ -1,0 +1,11 @@
+model=toto signal=ret symbol=TEAM horizon=1000
+
+              precision    recall  f1-score   support
+
+        down       0.33      0.45      0.38       770
+  stationary       0.33      0.00      0.01       744
+          up       0.32      0.51      0.39       785
+
+    accuracy                           0.33      2299
+   macro avg       0.33      0.32      0.26      2299
+weighted avg       0.33      0.33      0.27      2299

@@ -1,0 +1,11 @@
+model=chronos2 signal=imb symbol=NVDA horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.30      0.19      0.23     48484
+  stationary       0.37      0.64      0.47     48717
+          up       0.30      0.18      0.23     47901
+
+    accuracy                           0.34    145102
+   macro avg       0.32      0.34      0.31    145102
+weighted avg       0.32      0.34      0.31    145102

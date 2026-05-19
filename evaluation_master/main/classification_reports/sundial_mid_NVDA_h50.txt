@@ -1,0 +1,11 @@
+model=sundial signal=mid symbol=NVDA horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.30      0.24      0.26     40824
+  stationary       0.47      0.68      0.56     63920
+          up       0.30      0.16      0.21     40358
+
+    accuracy                           0.41    145102
+   macro avg       0.36      0.36      0.34    145102
+weighted avg       0.38      0.41      0.38    145102

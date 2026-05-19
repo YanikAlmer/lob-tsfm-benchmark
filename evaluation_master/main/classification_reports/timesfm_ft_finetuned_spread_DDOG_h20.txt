@@ -1,0 +1,11 @@
+model=timesfm_ft_finetuned signal=spread symbol=DDOG horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.40      0.32      0.36      1830
+  stationary       0.29      0.52      0.37      1061
+          up       0.41      0.30      0.35      1832
+
+    accuracy                           0.36      4723
+   macro avg       0.37      0.38      0.36      4723
+weighted avg       0.38      0.36      0.36      4723

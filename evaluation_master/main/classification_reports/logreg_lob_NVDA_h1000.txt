@@ -1,0 +1,11 @@
+model=logreg signal=lob symbol=NVDA horizon=1000
+
+              precision    recall  f1-score   support
+
+        down       0.32      0.90      0.47  23033738
+  stationary       0.54      0.02      0.04  26732906
+          up       0.32      0.09      0.14  22791418
+
+    accuracy                           0.32  72558062
+   macro avg       0.39      0.34      0.21  72558062
+weighted avg       0.40      0.32      0.21  72558062

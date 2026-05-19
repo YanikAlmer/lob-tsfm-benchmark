@@ -1,0 +1,11 @@
+model=ar10 signal=mid symbol=DDOG horizon=10
+
+              precision    recall  f1-score   support
+
+        down       0.50      0.20      0.28    856843
+  stationary       0.32      0.83      0.47    663496
+          up       0.50      0.21      0.29    874188
+
+    accuracy                           0.38   2394527
+   macro avg       0.44      0.41      0.35   2394527
+weighted avg       0.45      0.38      0.34   2394527

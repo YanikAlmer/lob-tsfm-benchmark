@@ -1,0 +1,11 @@
+model=deepof signal=lob symbol=NVDA horizon=10
+
+              precision    recall  f1-score   support
+
+        down       0.49      0.48      0.49  23700466
+  stationary       0.51      0.56      0.53  25279865
+          up       0.49      0.45      0.47  23595171
+
+    accuracy                           0.50  72575502
+   macro avg       0.50      0.50      0.50  72575502
+weighted avg       0.50      0.50      0.50  72575502

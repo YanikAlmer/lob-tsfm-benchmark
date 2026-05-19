@@ -1,0 +1,11 @@
+model=logreg signal=lob symbol=AMZN horizon=100
+
+              precision    recall  f1-score   support
+
+        down       0.41      0.21      0.28   9072862
+  stationary       0.33      0.43      0.37   7561672
+          up       0.38      0.46      0.41   9143896
+
+    accuracy                           0.36  25778430
+   macro avg       0.37      0.37      0.36  25778430
+weighted avg       0.37      0.36      0.35  25778430

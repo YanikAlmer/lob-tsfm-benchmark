@@ -1,0 +1,11 @@
+model=fincast signal=mid_z symbol=TEAM horizon=10
+
+              precision    recall  f1-score   support
+
+        down       0.33      0.40      0.36       725
+  stationary       0.44      0.38      0.41       810
+          up       0.35      0.33      0.34       764
+
+    accuracy                           0.37      2299
+   macro avg       0.37      0.37      0.37      2299
+weighted avg       0.37      0.37      0.37      2299

@@ -1,0 +1,11 @@
+model=moirai2 signal=imb symbol=AMZN horizon=10
+
+              precision    recall  f1-score   support
+
+        down       0.34      0.40      0.37     18920
+  stationary       0.29      0.12      0.17     13176
+          up       0.34      0.41      0.37     19400
+
+    accuracy                           0.33     51496
+   macro avg       0.32      0.31      0.30     51496
+weighted avg       0.33      0.33      0.32     51496

@@ -1,0 +1,11 @@
+model=chronos2_stride_100 signal=mid_z symbol=TEAM horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.45      0.31      0.37      3672
+  stationary       0.42      0.60      0.50      3991
+          up       0.43      0.37      0.39      3780
+
+    accuracy                           0.43     11443
+   macro avg       0.43      0.43      0.42     11443
+weighted avg       0.43      0.43      0.42     11443

@@ -1,0 +1,11 @@
+model=moirai2_stride_100 signal=spread symbol=AMZN horizon=10
+
+              precision    recall  f1-score   support
+
+        down       0.37      0.45      0.41     94580
+  stationary       0.32      0.12      0.18     66424
+          up       0.37      0.45      0.40     96424
+
+    accuracy                           0.36    257428
+   macro avg       0.35      0.34      0.33    257428
+weighted avg       0.36      0.36      0.35    257428

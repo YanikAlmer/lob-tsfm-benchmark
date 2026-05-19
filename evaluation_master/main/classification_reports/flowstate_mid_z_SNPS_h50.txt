@@ -1,0 +1,11 @@
+model=flowstate signal=mid_z symbol=SNPS horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.41      0.17      0.25       822
+  stationary       0.40      0.76      0.52       846
+          up       0.42      0.27      0.33       873
+
+    accuracy                           0.40      2541
+   macro avg       0.41      0.40      0.37      2541
+weighted avg       0.41      0.40      0.37      2541

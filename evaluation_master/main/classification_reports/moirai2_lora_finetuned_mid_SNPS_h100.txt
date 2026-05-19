@@ -1,0 +1,11 @@
+model=moirai2_lora_finetuned signal=mid symbol=SNPS horizon=100
+
+              precision    recall  f1-score   support
+
+        down       0.30      0.31      0.31       827
+  stationary       0.40      0.46      0.43       816
+          up       0.33      0.29      0.31       898
+
+    accuracy                           0.35      2541
+   macro avg       0.35      0.35      0.35      2541
+weighted avg       0.35      0.35      0.35      2541

@@ -1,0 +1,11 @@
+model=chronos2 signal=imb_0 symbol=AMZN horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.29      0.27      0.28     17679
+  stationary       0.32      0.44      0.37     15923
+          up       0.29      0.22      0.25     17894
+
+    accuracy                           0.30     51496
+   macro avg       0.30      0.31      0.30     51496
+weighted avg       0.30      0.30      0.30     51496

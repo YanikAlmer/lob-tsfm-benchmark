@@ -1,0 +1,11 @@
+model=sundial signal=ofi symbol=AMZN horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.31      0.18      0.23     18647
+  stationary       0.28      0.60      0.38     14044
+          up       0.31      0.16      0.21     18805
+
+    accuracy                           0.29     51496
+   macro avg       0.30      0.32      0.27     51496
+weighted avg       0.30      0.29      0.26     51496

@@ -1,0 +1,11 @@
+model=ar10 signal=mid symbol=TEAM horizon=100
+
+              precision    recall  f1-score   support
+
+        down       0.57      0.01      0.01    384047
+  stationary       0.35      1.00      0.51    406442
+          up       0.57      0.01      0.01    389038
+
+    accuracy                           0.35   1179527
+   macro avg       0.50      0.34      0.18   1179527
+weighted avg       0.50      0.35      0.19   1179527

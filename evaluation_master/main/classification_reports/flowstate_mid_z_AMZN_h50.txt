@@ -1,0 +1,11 @@
+model=flowstate signal=mid_z symbol=AMZN horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.34      0.11      0.17     17679
+  stationary       0.32      0.73      0.45     15923
+          up       0.34      0.19      0.25     17894
+
+    accuracy                           0.33     51496
+   macro avg       0.34      0.34      0.29     51496
+weighted avg       0.34      0.33      0.28     51496

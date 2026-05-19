@@ -1,0 +1,11 @@
+model=timesfm_ft_finetuned signal=spread symbol=TEAM horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.35      0.22      0.27       731
+  stationary       0.40      0.71      0.51       793
+          up       0.44      0.23      0.31       775
+
+    accuracy                           0.39      2299
+   macro avg       0.40      0.39      0.36      2299
+weighted avg       0.40      0.39      0.37      2299

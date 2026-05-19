@@ -1,0 +1,11 @@
+model=moirai2 signal=spread symbol=DDOG horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.42      0.32      0.36      1921
+  stationary       0.23      0.44      0.30       876
+          up       0.43      0.36      0.39      1926
+
+    accuracy                           0.36      4723
+   macro avg       0.36      0.37      0.35      4723
+weighted avg       0.39      0.36      0.36      4723

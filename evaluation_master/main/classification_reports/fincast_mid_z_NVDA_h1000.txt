@@ -1,0 +1,11 @@
+model=fincast signal=mid_z symbol=NVDA horizon=1000
+
+              precision    recall  f1-score   support
+
+        down       0.36      0.03      0.06     45936
+  stationary       0.37      0.98      0.54     53744
+          up       0.33      0.00      0.01     45422
+
+    accuracy                           0.37    145102
+   macro avg       0.36      0.34      0.20    145102
+weighted avg       0.36      0.37      0.22    145102

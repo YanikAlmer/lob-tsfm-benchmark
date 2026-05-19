@@ -1,0 +1,11 @@
+model=fincast signal=mid_z symbol=ARM horizon=100
+
+              precision    recall  f1-score   support
+
+        down       0.36      0.19      0.25      1362
+  stationary       0.39      0.79      0.52      1499
+          up       0.38      0.12      0.19      1299
+
+    accuracy                           0.39      4160
+   macro avg       0.38      0.37      0.32      4160
+weighted avg       0.38      0.39      0.33      4160

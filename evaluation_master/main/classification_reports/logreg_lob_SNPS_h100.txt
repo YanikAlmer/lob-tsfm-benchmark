@@ -1,0 +1,11 @@
+model=logreg signal=lob symbol=SNPS horizon=100
+
+              precision    recall  f1-score   support
+
+        down       0.30      0.24      0.27    437357
+  stationary       0.34      0.46      0.39    414620
+          up       0.37      0.32      0.34    438831
+
+    accuracy                           0.34   1290808
+   macro avg       0.34      0.34      0.33   1290808
+weighted avg       0.34      0.34      0.33   1290808

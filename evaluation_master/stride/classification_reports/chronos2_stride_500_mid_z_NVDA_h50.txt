@@ -1,0 +1,11 @@
+model=chronos2_stride_500 signal=mid_z symbol=NVDA horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.32      0.18      0.23     40824
+  stationary       0.46      0.66      0.55     63920
+          up       0.31      0.23      0.26     40358
+
+    accuracy                           0.41    145102
+   macro avg       0.36      0.36      0.35    145102
+weighted avg       0.38      0.41      0.38    145102

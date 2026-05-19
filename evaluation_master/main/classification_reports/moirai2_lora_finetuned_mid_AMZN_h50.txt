@@ -1,0 +1,11 @@
+model=moirai2_lora_finetuned signal=mid symbol=AMZN horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.34      0.28      0.31     17679
+  stationary       0.34      0.50      0.40     15923
+          up       0.34      0.25      0.29     17894
+
+    accuracy                           0.34     51496
+   macro avg       0.34      0.34      0.33     51496
+weighted avg       0.34      0.34      0.33     51496

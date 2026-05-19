@@ -1,0 +1,11 @@
+model=lagllama signal=mid symbol=TEAM horizon=1000
+
+              precision    recall  f1-score   support
+
+        down       0.34      0.59      0.43       392
+  stationary       0.36      0.41      0.39       365
+          up       0.35      0.04      0.08       400
+
+    accuracy                           0.35      1157
+   macro avg       0.35      0.35      0.30      1157
+weighted avg       0.35      0.35      0.29      1157

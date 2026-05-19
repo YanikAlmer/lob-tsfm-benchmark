@@ -1,0 +1,11 @@
+model=chronos2_ft_finetuned signal=mid symbol=DDOG horizon=10
+
+              precision    recall  f1-score   support
+
+        down       0.39      0.45      0.41      1701
+  stationary       0.32      0.20      0.25      1301
+          up       0.40      0.45      0.43      1721
+
+    accuracy                           0.38      4723
+   macro avg       0.37      0.37      0.36      4723
+weighted avg       0.37      0.38      0.37      4723

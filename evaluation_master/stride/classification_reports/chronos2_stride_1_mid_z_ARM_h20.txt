@@ -1,0 +1,11 @@
+model=chronos2_stride_1 signal=mid_z symbol=ARM horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.41      0.27      0.32    657143
+  stationary       0.42      0.62      0.50    764039
+          up       0.40      0.31      0.35    653967
+
+    accuracy                           0.41   2075149
+   macro avg       0.41      0.40      0.39   2075149
+weighted avg       0.41      0.41      0.40   2075149

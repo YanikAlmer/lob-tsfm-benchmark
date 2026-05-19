@@ -1,0 +1,11 @@
+model=ar10 signal=mid symbol=SNPS horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.56      0.17      0.26    422832
+  stationary       0.39      0.92      0.55    454723
+          up       0.56      0.15      0.24    424811
+
+    accuracy                           0.43   1302366
+   macro avg       0.51      0.41      0.35   1302366
+weighted avg       0.50      0.43      0.36   1302366

@@ -1,0 +1,11 @@
+model=chronos2_ft_finetuned signal=mid symbol=NVDA horizon=1000
+
+              precision    recall  f1-score   support
+
+        down       0.33      0.04      0.08     45936
+  stationary       0.37      0.92      0.53     53744
+          up       0.31      0.04      0.07     45422
+
+    accuracy                           0.37    145102
+   macro avg       0.34      0.33      0.23    145102
+weighted avg       0.34      0.37      0.24    145102

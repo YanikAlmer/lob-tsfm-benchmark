@@ -1,0 +1,11 @@
+model=ar10 signal=mid symbol=NVDA horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.42      0.01      0.02  24207395
+  stationary       0.34      0.99      0.50  24368481
+          up       0.44      0.01      0.02  24006836
+
+    accuracy                           0.34  72582712
+   macro avg       0.40      0.34      0.18  72582712
+weighted avg       0.40      0.34      0.18  72582712

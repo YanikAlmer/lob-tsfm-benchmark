@@ -1,0 +1,11 @@
+model=toto_full_ft_finetuned signal=mid symbol=NVDA horizon=20
+
+              precision    recall  f1-score   support
+
+        down       0.36      0.29      0.32     48484
+  stationary       0.36      0.69      0.47     48717
+          up       0.39      0.10      0.16     47901
+
+    accuracy                           0.36    145102
+   macro avg       0.37      0.36      0.32    145102
+weighted avg       0.37      0.36      0.32    145102

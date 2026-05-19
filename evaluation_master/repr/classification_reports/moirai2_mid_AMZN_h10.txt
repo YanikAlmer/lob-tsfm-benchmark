@@ -1,0 +1,11 @@
+model=moirai2 signal=mid symbol=AMZN horizon=10
+
+              precision    recall  f1-score   support
+
+        down       0.35      0.47      0.40     18920
+  stationary       0.32      0.02      0.03     13176
+          up       0.36      0.47      0.41     19400
+
+    accuracy                           0.35     51496
+   macro avg       0.34      0.32      0.28     51496
+weighted avg       0.35      0.35      0.31     51496

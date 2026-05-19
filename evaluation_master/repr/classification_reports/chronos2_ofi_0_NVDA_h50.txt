@@ -1,0 +1,11 @@
+model=chronos2 signal=ofi_0 symbol=NVDA horizon=50
+
+              precision    recall  f1-score   support
+
+        down       0.23      0.21      0.22     40824
+  stationary       0.42      0.45      0.43     63920
+          up       0.22      0.21      0.22     40358
+
+    accuracy                           0.32    145102
+   macro avg       0.29      0.29      0.29    145102
+weighted avg       0.31      0.32      0.31    145102

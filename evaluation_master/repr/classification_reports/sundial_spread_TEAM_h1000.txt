@@ -1,0 +1,11 @@
+model=sundial signal=spread symbol=TEAM horizon=1000
+
+              precision    recall  f1-score   support
+
+        down       0.37      0.13      0.19       770
+  stationary       0.34      0.82      0.48       744
+          up       0.42      0.14      0.21       785
+
+    accuracy                           0.36      2299
+   macro avg       0.38      0.36      0.30      2299
+weighted avg       0.38      0.36      0.29      2299
